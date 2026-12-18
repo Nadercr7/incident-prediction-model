@@ -1,3 +1,13 @@
+![Incident forecasting](project-header.svg)
+
+# Incident forecasting
+
+A Gradient Boosting pipeline for annual incident counts with a sample input schema.
+
+Use `python main.py --help` for the input and year options. The included sample illustrates the schema. The figures below describe a historical run and cannot be reproduced from the sample alone.
+
+---
+
 <div align="center">
 
 # 📊 Incident Count Prediction Model
